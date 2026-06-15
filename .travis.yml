@@ -1,0 +1,4 @@
+language: minimal
+dist: focal
+script:  echo "Testing"
+install: skip
